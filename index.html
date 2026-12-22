@@ -1,0 +1,41 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>quantum-laplace-audio-3d</title>
+    <style>
+      :root { color-scheme: dark; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 100%; height: 100%; overflow: hidden;
+        background: #05060a; font-family: system-ui, sans-serif; }
+      #app { position: fixed; inset: 0; }
+      #wigner-panel {
+        position: fixed; left: 16px; top: 78px; z-index: 21;
+        display: none; background: rgba(13, 17, 32, 0.66);
+        border: 1px solid rgba(150,170,255,0.16); border-radius: 14px; padding: 10px;
+        backdrop-filter: blur(18px);
+      }
+      #wigner-panel.on { display: block; }
+      #wigner-panel h4 {
+        color: #a9b4d8; font-size: 11px; font-weight: 500;
+        margin-bottom: 6px; letter-spacing: 0.3px;
+      }
+      #wigner {
+        display: none; width: 200px; height: 200px;
+        border-radius: 4px;
+      }
+      #wigner-panel .hint { color: #7a89b8; font-size: 10px; margin-top: 4px; }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="wigner-panel">
+      <h4>Wigner-Ville W(t, &omega;) — plano de fases</h4>
+      <canvas id="wigner"></canvas>
+      <div class="hint">gira con &alpha; (FrFT rota la WVD) · eje h=t, v=&omega;</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

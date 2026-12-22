@@ -1,0 +1,21 @@
+{
+  "name": "quantum-laplace-audio-3d",
+  "version": "0.1.0",
+  "description": "Simulador y sintetizador 3D/4D en tiempo real: FrFT, plano de Laplace y rotaciones 4D con cuaterniones.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lil-gui": "^0.19.2",
+    "mathjs": "^12.4.2",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.169.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}

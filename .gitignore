@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dependencies / builds
+node_modules/
+dist/
+.venv/
+venv/
+
+# python
+__pycache__/
+*.pyc
+
+# NOTE: los WAV de ejemplo SÍ se versionan (para poder escuchar los resultados
+# sin correr Python). Se regeneran con run_simulation.py / quantum_*.py.
+
+# throwaway
+_shot.mjs
+.DS_Store
+Thumbs.db
